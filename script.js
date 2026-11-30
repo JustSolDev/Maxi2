@@ -3522,7 +3522,7 @@ class PlanetMaxiController {
       dlEl.download = `MAXI-CUTOUT-${cit.rank.replace('#', '')}-${cit.name.replace(/\s+/g, '-')}.png`;
     }
     if (shareXEl) {
-      const tweetText = `Just caught ${cit.rank} ${cit.name} (${cit.title.replace(/^[👑★]\s*/, '')}) in the 3D MAXI WORLD ORDER Claw Machine.\n\n$MAXI CA: EBCpGdXuS34WZuX13thrku2KmuLSe3Tf2gMtMKndpump\n@maxiworldorder`;
+      const tweetText = `Just caught ${cit.rank} ${cit.name} (${cit.title.replace(/^[👑★]\s*/, '')}) in the 3D MAXI WORLD ORDER Claw Machine.\n\n$MAXI CA: EBCpGdXuS34WZuX13thrku2KmuLSe3Tf2gMtMKndpump\n@maxitheswolecat`;
       shareXEl.href = `https://twitter.com/intent/tweet?text=${encodeURIComponent(tweetText)}`;
     }
 
@@ -4730,7 +4730,7 @@ class CommunitySuiteController {
     this.pnlMultiplier = '+4,200%';
     this.pnlEntry = 'GENESIS ENTRY';
     this.pnlTarget = '$100M+ TARGET';
-    this.pnlHandle = '@MAXIWORLDORDER';
+    this.pnlHandle = '@MAXITHESWOLECAT';
     this.pnlTheme = 'EMERALD';
     this.pnlCitizenIdx = 0;
 
@@ -5117,7 +5117,7 @@ class CommunitySuiteController {
 
       ctx.fillStyle = pal.accent;
       ctx.font = '700 15px "JetBrains Mono", monospace';
-      ctx.fillText(`𝕏 @MAXIWORLDORDER · T.ME/MAXICOLLECTIVE`, 74, h * 0.78);
+      ctx.fillText(`𝕏 @MAXITHESWOLECAT · T.ME/MAXICOLLECTIVE`, 74, h * 0.78);
       ctx.restore();
     }
 
@@ -5462,7 +5462,7 @@ class CommunitySuiteController {
 
     ctx.fillStyle = '#e5b869';
     ctx.textAlign = 'right';
-    ctx.fillText('𝕏 @MAXIWORLDORDER · T.ME/MAXICOLLECTIVE', w - 52, h - 48);
+    ctx.fillText('𝕏 @MAXITHESWOLECAT · T.ME/MAXICOLLECTIVE', w - 52, h - 48);
   }
 
   /* -----------------------------------------------------------------------
@@ -5558,7 +5558,7 @@ class CommunitySuiteController {
     const handleInput = document.getElementById('pnlHandleInput');
     if (handleInput) {
       handleInput.addEventListener('input', () => {
-        this.pnlHandle = handleInput.value || '@MAXIWORLDORDER';
+        this.pnlHandle = handleInput.value || '@MAXITHESWOLECAT';
         this.renderPnlFlexCanvas();
       });
     }
@@ -5718,7 +5718,7 @@ class CommunitySuiteController {
 
     ctx.fillStyle = th.accent;
     ctx.font = '600 15px "JetBrains Mono", monospace';
-    ctx.fillText(`OPERATIVE: ${(this.pnlHandle || '@MAXIWORLDORDER').toUpperCase()}`, 56, 102);
+    ctx.fillText(`OPERATIVE: ${(this.pnlHandle || '@MAXITHESWOLECAT').toUpperCase()}`, 56, 102);
 
     // 4. Giant PnL Multiplier Readout
     ctx.fillStyle = th.accent;
@@ -5778,7 +5778,7 @@ class CommunitySuiteController {
 
     ctx.fillStyle = th.accent;
     ctx.textAlign = 'right';
-    ctx.fillText('𝕏 @MAXIWORLDORDER · T.ME/MAXICOLLECTIVE', w - 56, h - 48);
+    ctx.fillText('𝕏 @MAXITHESWOLECAT · T.ME/MAXICOLLECTIVE', w - 56, h - 48);
   }
 }
 
