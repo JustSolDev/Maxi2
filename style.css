@@ -1579,6 +1579,48 @@ body {
   border: 0;
 }
 
+
+/* =========================================================================
+   8b. COMMUNITY BANNER & SWOLE CAT SOCIALS
+   ========================================================================= */
+.community-section {
+  padding: 52px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.community-banner {
+  margin: 0;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  overflow: hidden;
+}
+
+.community-banner img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.community-socials {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px;
+  margin-top: 18px;
+}
+
+.community-socials a {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  color: var(--text-muted);
+  text-decoration: none;
+  letter-spacing: 0.06em;
+}
+
+.community-socials a:hover {
+  color: var(--text);
+}
+
 /* =========================================================================
    8. FOOTER
    ========================================================================= */
